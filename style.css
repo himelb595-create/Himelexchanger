@@ -1,0 +1,157 @@
+body{
+    margin:0;
+    font-family:Poppins,sans-serif;
+    background:#0f172a;
+    color:#fff;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    background:#111827;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    background:#22c55e;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+#services{
+    padding:40px 20px;
+}
+
+.card{
+    background:#1e293b;
+    margin:15px 0;
+    padding:20px;
+    border-radius:10px;
+}
+
+#contact{
+    padding:40px 20px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+
+.hero-banner{
+    width:100%;
+    max-width:950px;
+    display:block;
+    margin:0 auto 25px;
+    border-radius:20px;
+    box-shadow:0 0 30px #00e5ff;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.btn-call{
+    background:#ff6b00;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+    box-shadow:0 0 20px #00e5ff;
+}
+
+.card{
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,229,255,.4);
+}
+
+.floating-whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    background:#25D366;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    text-decoration:none;
+    box-shadow:0 0 20px rgba(37,211,102,.6);
+    animation:float 2s infinite;
+    z-index:999;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+#reviews{
+padding:70px 20px;
+text-align:center;
+}
+
+.review-card{
+background:#1b2438;
+margin:20px auto;
+padding:25px;
+border-radius:15px;
+max-width:600px;
+box-shadow:0 0 20px rgba(0,229,255,.25);
+transition:.3s;
+}
+
+.review-card:hover{
+transform:scale(1.03);
+}
+
+#faq{
+padding:70px 20px;
+}
+
+.faq-item{
+background:#1e293b;
+padding:20px;
+margin:15px 0;
+border-radius:15px;
+border-left:5px solid #00e5ff;
+transition:.3s;
+}
+
+.faq-item:hover{
+transform:translateX(8px);
+}
